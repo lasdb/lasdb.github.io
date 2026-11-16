@@ -68,7 +68,8 @@ Dr. Rosa Navarro: Leading Developmental Biology research in Mexico, <br>
 Dr. Martín Estermann: from Argentina to the world, <br>
 Dr. Estefanía Sánchez-Vásquez: LatinxDB Chair 2025-2026 <br>
 Dr. Ariel Waisman, Lab of applied research in neuroscience, FLENI, CONICET, Argentina<br>
-Dr. Bruno Vellutini, Federal University of Minas Gerais'
+Dr. Bruno Vellutini, Federal University of Minas Gerais<br>
+Dr. Lorena Agostini Maia, LatinXinDB Social Media Coordinator'
     imageSm: 'img/news/latinxdb-sm.png'
     imageBg: '../img/news//latinxDB-inter-bg.jpg'
     URL: 'https://sites.google.com/view/latinxindb/english/interviews'
