@@ -8,7 +8,7 @@ news:
 
   - title: 'LASDB Students/Postdocs/Early career investigators Seminar Series'
     date: '30/110/26'
-    subtitle: 'Showcasing Latin American Deelopmental Biology'
+    subtitle: 'Showcasing Latin American Developmental Biology'
     body: '<b>Friday December 4th, 2026</b><br>
     LASDB Students/Postdocs/Early Investigators Seminar Series<br><br>
     9.00 AM Mexico<br>
